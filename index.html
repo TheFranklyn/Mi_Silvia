@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Un Mes Contigo, Silvia 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Canvas para fondo de estrellas -->
+  <canvas id="starsCanvas"></canvas>
+
+  <!-- Contenedor de pájaros SVG -->
+  <div id="birdsContainer"></div>
+
+  <!-- Contenedor de corazones flotantes -->
+  <div id="heartsContainer"></div>
+
+  <!-- Partículas de destello -->
+  <div id="sparklesContainer"></div>
+
+  <!-- Contenido principal -->
+  <main class="main-wrapper">
+
+    <!-- Encabezado -->
+    <header class="hero-section">
+      <div class="moon-glow"></div>
+      <div class="title-box">
+        <p class="subtitle-top">✨ Un regalo del corazón ✨</p>
+        <h1 class="main-title">Silvia</h1>
+        <p class="month-badge">🌹 1 Mes de Amor 🌹</p>
+      </div>
+    </header>
+
+    <!-- Tarjeta principal de amor -->
+    <section class="love-card">
+      <div class="card-inner">
+        <div class="card-glow"></div>
+
+        <div class="heart-big pulse-heart">💖</div>
+
+        <h2 class="card-title">Mi Amor, Mi Silvia</h2>
+
+        <p class="love-text">
+          Hace un mes, el universo conspiro para que nuestros caminos se cruzaran,
+          y desde ese dia, todo en mi mundo se lleno de luz, de colores y de ti.
+        </p>
+
+        <div class="divider">
+          <span>💕</span>
+          <span class="line"></span>
+          <span>💕</span>
+        </div>
+
+        <p class="love-text">
+          Con cada amanecer pienso en tu sonrisa, en tu mirada que me derrite,
+          en tu risa que es mi cancion favorita. Eres el poema mas hermoso
+          que la vida me ha regalado.
+        </p>
+
+        <div class="divider">
+          <span>💕</span>
+          <span class="line"></span>
+          <span>💕</span>
+        </div>
+
+        <p class="love-text">
+          Un mes parece poco para todo lo que ya siento por ti,
+          pero es suficiente para saber que quiero millones de meses mas
+          a tu lado, de tu mano, mirando el mismo cielo.
+        </p>
+
+        <div class="reasons-grid">
+          <div class="reason-card" style="--delay: 0s">
+            <span class="reason-icon">🌸</span>
+            <p>Tu sonrisa ilumina mis días</p>
+          </div>
+          <div class="reason-card" style="--delay: 0.2s">
+            <span class="reason-icon">⭐</span>
+            <p>Eres mi estrella favorita</p>
+          </div>
+          <div class="reason-card" style="--delay: 0.4s">
+            <span class="reason-icon">🦋</span>
+            <p>Me llenas de mariposas</p>
+          </div>
+          <div class="reason-card" style="--delay: 0.6s">
+            <span class="reason-icon">🌙</span>
+            <p>Eres mi luna en la noche</p>
+          </div>
+          <div class="reason-card" style="--delay: 0.8s">
+            <span class="reason-icon">🎶</span>
+            <p>Tu voz es mi melodía</p>
+          </div>
+          <div class="reason-card" style="--delay: 1s">
+            <span class="reason-icon">💫</span>
+            <p>Contigo todo brilla más</p>
+          </div>
+        </div>
+
+        <div class="special-message">
+          <p class="quote">
+            "Te amo, Silvia. No solo hoy, sino cada día que el sol sale
+            y cada noche que las estrellas brillan. Eres mi todo."
+          </p>
+          <p class="signature">— Con todo mi amor 💗</p>
+        </div>
+
+        <!-- Contador -->
+        <div class="counter-section">
+          <p class="counter-label">Llevamos juntos</p>
+          <div class="counter-display">
+            <div class="count-box">
+              <span id="days" class="count-num">30</span>
+              <span class="count-unit">días</span>
+            </div>
+            <div class="count-sep">✦</div>
+            <div class="count-box">
+              <span id="hours" class="count-num">720</span>
+              <span class="count-unit">horas</span>
+            </div>
+            <div class="count-sep">✦</div>
+            <div class="count-box">
+              <span id="minutes" class="count-num">43200</span>
+              <span class="count-unit">minutos</span>
+            </div>
+          </div>
+          <p class="counter-sub">de momentos mágicos contigo</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sección de promesas -->
+    <section class="promises-section">
+      <h2 class="promises-title">Mis Promesas Para Ti 🌹</h2>
+      <div class="promises-list">
+        <div class="promise-item">
+          <span class="promise-icon">💝</span>
+          <p>Prometerte una sonrisa cada mañana</p>
+        </div>
+        <div class="promise-item">
+          <span class="promise-icon">🌟</span>
+          <p>Ser tu refugio en los días de tormenta</p>
+        </div>
+        <div class="promise-item">
+          <span class="promise-icon">🕊️</span>
+          <p>Amarte con la misma intensidad cada día</p>
+        </div>
+        <div class="promise-item">
+          <span class="promise-icon">🌺</span>
+          <p>Hacerte sentir la mujer más especial del mundo</p>
+        </div>
+        <div class="promise-item">
+          <span class="promise-icon">✨</span>
+          <p>Llenar tu vida de momentos inolvidables</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer final -->
+    <footer class="love-footer">
+      <div class="footer-hearts">
+        <span>💗</span><span>💓</span><span>💖</span><span>💕</span><span>💞</span>
+      </div>
+      <p class="footer-text">Feliz Primer Mes, Silvia 🌹</p>
+      <p class="footer-sub">El primero de muchos juntos...</p>
+      <div class="footer-hearts">
+        <span>💞</span><span>💕</span><span>💖</span><span>💓</span><span>💗</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
